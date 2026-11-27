@@ -7,7 +7,7 @@ summary: Aggiungi un account NetApp Support Site a Workload Factory e registralo
 = Registra il tuo account Workload Factory per il supporto NetApp
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -55,7 +55,7 @@ Selezionando questa opzione si apre la console NetApp in una nuova scheda del br
 La pagina *risorse* dovrebbe mostrare che il tuo account è registrato per il supporto.
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["Una schermata che mostra il numero di serie di un account, una casella di controllo verde e il testo registrato per il supporto."]
+image:screenshot-support-registration.png["Una schermata che mostra il numero di serie di un account, una casella di controllo verde e il testo registrato per il supporto."]
 
 +
 Tieni presente che gli altri utenti NetApp Console non vedranno lo stesso stato di registrazione del supporto se non hanno associato un account del sito di supporto NetApp al loro accesso NetApp Console. Tuttavia, ciò non significa che il tuo account NetApp non sia registrato per l'assistenza. Se almeno un utente dell'account ha seguito questi passaggi, il tuo account è stato registrato.
@@ -93,7 +93,7 @@ Selezionando questa opzione si apre la console NetApp in una nuova scheda del br
 
 . Individuare il numero di serie dell'ID account nella pagina risorse di supporto.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["Schermata del menu Help (Guida) in cui Support (Assistenza) è la prima opzione elencata"]
+image:screenshot-serial-number.png["Schermata del menu Help (Guida) in cui Support (Assistenza) è la prima opzione elencata"]
 
 . Accedere a https://register.netapp.com["Sito per la registrazione del supporto NetApp"^] e selezionare *non sono un cliente NetApp registrato*.
 . Compilare i campi obbligatori (con asterischi rossi).
