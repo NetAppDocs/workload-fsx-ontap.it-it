@@ -39,7 +39,7 @@ Il numero massimo di tag che è possibile applicare a un file system è 50.
 [[manage-ontap-credentials]]
 == Gestisci le credenziali ONTAP
 
-Gestisci le credenziali ONTAP per un file system FSx for ONTAP in NetApp Workload Factory. Workload Factory ha due tipi di credenziali: primarie e con restrizioni. Per impostazione predefinita, il file system utilizza le credenziali ONTAP primarie. Le credenziali con restrizioni vengono utilizzate solo per le operazioni di AI (AIOps) come Ask Me, costruttore di regole e dashboard personalizzate. Puoi aggiungere facoltativamente un set di credenziali con restrizioni e aggiornare uno dei due set di credenziali in qualsiasi momento.
+Gestisci le credenziali ONTAP per un file system FSx for ONTAP in NetApp Workload Factory. Workload Factory ha due tipi di credenziali: primarie e con restrizioni. Per impostazione predefinita, il file system utilizza le credenziali ONTAP primarie. Le credenziali con restrizioni vengono utilizzate solo per le operazioni AI (AIOps) come Ask Me, Custom rules e Custom dashboards. Puoi facoltativamente aggiungere un set di credenziali con restrizioni e aggiornare uno dei due set di credenziali in qualsiasi momento.
 
 Puoi eseguire le seguenti attività:
 

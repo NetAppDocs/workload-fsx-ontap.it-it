@@ -74,6 +74,32 @@ Il processo di risoluzione ha inizio. Seleziona il menu Impostazioni account e p
 
 
 
+[[customize-a-configuration-as-a-custom-rule]]
+== Personalizza una configurazione come regola personalizzata
+
+Abbina un controllo dell'architettura allo standard della tua organizzazione in modo che la raccomandazione originale rimanga disponibile.
+
+Se l'opzione *Personalizza come regola* è disponibile, puoi creare una regola personalizzata a partire da quella configurazione. Il prompt viene precompilato in base alla configurazione e non verrà inviato finché non lo invii.
+
+.Fasi
+. Accedere utilizzando uno dei link:https://docs.netapp.com/us-en/workload-setup-admin/console-experiences.html["esperienze di console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger viene utilizzata per navigare tra carichi di lavoro quali storage, eda, ai, database, vmware e amministrazione."] e poi seleziona *Well-architected*.
+. Seleziona la configurazione che vuoi modificare.
+. Se l'opzione *Personalizza come regola* è disponibile, selezionala.
++
+Le regole personalizzate si aprono con un prompt basato sulla tua configurazione. Il prompt non viene inviato. Modifica il prompt per utilizzare una risorsa, una soglia o un controllo diversi.
+
+. Completa i passaggi per rivedere il prompt, convalidare la regola e salvarla o pianificarla. La regola rimane in bozza finché non la pianifichi.
++
+link:create-custom-rule.html["Crea una regola personalizzata"]
+
+
+
+.Risultato
+La configurazione originale rimane nella dashboard well-architected e non viene rimossa. La descrizione della regola spiega che la regola si basa su questa configurazione. Una regola personalizzata legge solo il tuo ambiente. Per applicare la raccomandazione, aggiorna la configurazione nella dashboard.
+
+
+
 [[dismiss-a-configuration-analysis]]
 == Ignora un'analisi di configurazione
 

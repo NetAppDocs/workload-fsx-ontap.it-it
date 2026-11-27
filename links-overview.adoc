@@ -11,7 +11,7 @@ summary: Un collegamento Workload Factory crea una relazione di trust e connetti
 
 
 [role="lead"]
-Un collegamento NetApp Workload Factory crea una relazione di fiducia e connettività tra un account Workload Factory e uno o più file system FSx for ONTAP. Questo ti permette di monitorare e gestire alcune funzionalità del file system direttamente tramite le chiamate REST API di ONTAP che non sono disponibili tramite l'API Amazon FSx for ONTAP.
+Un collegamento di NetApp Workload Factory crea una relazione di trust e connettività tra un account Workload Factory e uno o più file system FSx for ONTAP. Un collegamento ti consente di monitorare e gestire direttamente alcune funzionalità del file system tramite chiamate ONTAP REST API che non sono disponibili tramite l'API di Amazon FSx for ONTAP.
 
 Non ti serve un link per iniziare a usare Workload Factory, ma in alcuni casi dovrai crearne uno per sbloccare tutte le funzionalità e le capacità di Workload Factory.
 
@@ -20,12 +20,12 @@ Non ti serve un link per iniziare a usare Workload Factory, ma in alcuni casi do
 [[why-links-are-beneficial]]
 == Perché i link sono utili
 
-I link sono vantaggiosi perché consentono a Workload Factory di eseguire operazioni che non sono disponibili nativamente tramite l'API Amazon FSx for ONTAP. I link abilitano funzionalità e automazioni avanzate di ONTAP, che migliorano la gestione dei file system FSx for ONTAP.
+I link consentono a Workload Factory di eseguire operazioni che non sono disponibili in modo nativo tramite l'API di Amazon FSx for ONTAP. I link abilitano funzionalità e automazioni avanzate di ONTAP, che migliorano la gestione dei file system FSx for ONTAP.
 
-Ecco alcuni vantaggi dell'utilizzo dei link:
+I link offrono questi vantaggi:
 
-* Il collegamento consente alla NetApp Console di inviare comandi ONTAP direttamente al tuo file system FSx for ONTAP, portando funzionalità avanzate di ONTAP oltre ciò che AWS offre nativamente.
-* I link sfruttano AWS Lambda per eseguire codice in risposta agli eventi. Questo approccio serverless elimina la dipendenza da un'istanza in esecuzione nella tua VPC.
+* I link consentono alla NetApp Console di inviare comandi ONTAP direttamente al tuo FSx for ONTAP file system, fornendo funzionalità ONTAP avanzate che vanno oltre quelle offerte nativamente da AWS.
+* I link utilizzano AWS Lambda per eseguire codice in risposta agli eventi. Questo approccio serverless elimina la dipendenza da un'istanza in esecuzione nella tua VPC.
 
 
 
@@ -33,22 +33,22 @@ Ecco alcuni vantaggi dell'utilizzo dei link:
 [[how-links-work]]
 == Come funzionano i link
 
-I link sfruttano AWS Lambda. Lambda esegue codice in risposta agli eventi e gestisce automaticamente le risorse di calcolo necessarie a tale codice. I link che crei fanno parte del tuo NetApp account e sono associati a un account AWS.
+I link utilizzano AWS Lambda. Lambda esegue il codice in risposta agli eventi e gestisce automaticamente le risorse di calcolo necessarie per tale codice. I link che crei fanno parte del tuo account NetApp e sono associati a un account AWS.
 
-Dopo aver creato un collegamento, puoi associarlo a uno o più file system FSx for ONTAP. Ogni file system può essere associato solo a un collegamento nello stesso account NetApp. Se hai più account NetApp, un singolo file system può essere associato a ulteriori collegamenti sotto account NetApp diversi.
+Dopo aver creato un collegamento, puoi associarlo a uno o più file system FSx for ONTAP. Puoi selezionare più file system e associarli a un collegamento nuovo o esistente in un'unica operazione, anche se il collegamento ha già file system associati. Ogni file system può essere associato a un solo collegamento nello stesso account NetApp. Se hai più account NetApp, un singolo file system può essere associato a collegamenti aggiuntivi in account NetApp diversi.
 
-Crei e associ collegamenti dal workload di Storage in Workload Factory.
+Puoi creare e associare collegamenti dalla pagina Collegamenti nel menu Amministrazione di Workload Factory.
 
-Puoi autenticare i collegamenti utilizzando le credenziali memorizzate nel servizio credenziali di Workload Factory oppure con le tue credenziali memorizzate in AWS Secrets Manager. Workload Factory non supporta la modifica dei metodi di autenticazione.
+Puoi autenticare i link utilizzando le credenziali memorizzate nel servizio credenziali di Workload Factory o in AWS Secrets Manager. Workload Factory non supporta la modifica dei metodi di autenticazione.
 
-La connettività dei link per gli account GovCloud è supportata. NetApp Workload Factory utilizza le chiavi di autenticazione GovCloud, consentendo un accesso sicuro e senza agenti a FSx for ONTAP tramite meccanismi approvati GovCloud.
+Workload Factory supporta la connettività dei link per gli account GovCloud. Workload Factory utilizza chiavi di autenticazione GovCloud, consentendo un accesso sicuro e senza agenti alle operazioni di FSx for ONTAP tramite meccanismi approvati da GovCloud.
 
 
 
 [[costs]]
 == Costi
 
-Ogni transazione eseguita da Lambda comporta un costo. Poiché Lambda funge da proxy tra i due sistemi, viene addebitato un costo quando Lambda invia una richiesta all'API REST di ONTAP su un file system e quando invia la risposta a Workload Factory.
+Ogni transazione eseguita da Lambda comporta un costo. Poiché Lambda funge da proxy tra Workload Factory e il file system, ti viene addebitato un costo quando Lambda invia una richiesta all'API REST di ONTAP su un file system e quando invia la risposta a Workload Factory.
 
 link:https://aws.amazon.com/lambda/pricing/["Scopri di più sui costi relativi all'utilizzo di AWS Lambda"^]
 
@@ -71,9 +71,9 @@ Le funzionalità che richiedono un collegamento includono:
 * Creazione e gestione di policy di snapshot per SLA di protezione personalizzati
 * Miglioramenti alla gestione degli inode per la gestione automatica della capacità
 * Crescita automatica del volume per la scalabilità elastica
-* Creazione e gestione di cloni, per la clonazione istantanea dei dati sul posto
-* Visualizzazione di metriche aggiuntive direttamente da ONTAP, come la versione di ONTAP
-* Visualizzazione dei dettagli LIF di storage VM e cluster, inclusi ruoli, endpoint, nodi, indirizzi IP e stato
+* Creazione e gestione di cloni per la clonazione istantanea dei dati in-place
+* Metriche aggiuntive direttamente da ONTAP, come la versione di ONTAP
+* Dettagli delle LIF delle VM di storage e del cluster, inclusi ruoli, endpoint, nodi, indirizzi IP e stato
 * Scomposizione dei componenti per gli eventi di latenza
 
 

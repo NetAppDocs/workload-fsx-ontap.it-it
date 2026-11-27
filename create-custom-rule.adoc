@@ -14,7 +14,7 @@ summary: Crea una regola architetturale personalizzata utilizzando il linguaggio
 
 
 [role="lead"]
-Crea regole personalizzate per verificare le tue risorse FSx for ONTAP in Workload Factory rispetto agli standard della tua organizzazione. Descrivi ogni regola in modo semplice e il costruttore di regole AI trasformerà la tua richiesta in una regola convalidata.
+Crea regole personalizzate per verificare le tue risorse FSx for ONTAP in Workload Factory rispetto agli standard della tua organizzazione. Descrivi ogni regola in modo semplice e Workload Factory trasformerà la tua richiesta in una regola convalidata.
 
 .A proposito di questa attività
 Il processo di configurazione delle regole ti guida attraverso ogni fase: creazione della regola, verifica di come l'IA l'ha interpretata e controllo dei risultati prima di programmare le revisioni periodiche. Mantieni il controllo durante tutto il processo. Il sistema suggerisce una regola in base alla tua richiesta, ma non succede nulla finché non la approvi.
@@ -34,11 +34,16 @@ NOTE: Se l'amministratore del tuo account ha disattivato le funzionalità di int
 [[create-a-rule]]
 == Crea una regola
 
+Descrivi il controllo che desideri, in modo da poter esaminare la regola prima che venga eseguita sulle tue risorse.
+
 .Fasi
 . Accedere utilizzando uno dei link:https://docs.netapp.com/us-en/workload-setup-admin/console-experiences.html["esperienze di console"^].
-. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger viene utilizzata per navigare tra carichi di lavoro quali storage, eda, ai, database, vmware e amministrazione."] e poi seleziona *Well-architected* > *Costruttore di regole*.
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger viene utilizzata per navigare tra carichi di lavoro quali storage, eda, ai, database, vmware e amministrazione."] e poi seleziona *Well-architected* > *Regole personalizzate*.
 +
-Quando apri il costruttore di regole, vengono visualizzati dei prompt di esempio per aiutarti a scrivere la tua regola personalizzata. Puoi selezionare *Copia prompt* per copiare un prompt di esempio nella casella di testo della finestra di dialogo AI.
+Quando apri Regole personalizzate, vedi prompt di esempio che ti aiutano a scrivere la tua regola personalizzata. Puoi selezionare *Copia prompt* per copiare un prompt di esempio nella casella di testo della finestra di dialogo AI.
+
++
+Se hai aperto Regole personalizzate da una configurazione ben strutturata, il prompt è già precompilato e non viene inviato. Modifica il prompt prima di continuare.
 
 . Nel campo *Crea una regola*, inserisci la descrizione della regola in linguaggio naturale. Sii il più preciso possibile riguardo a:
 +
@@ -59,7 +64,7 @@ L'IA analizza il tuo prompt e genera una definizione di regola.
 [[review-the-ai-interpretation]]
 == Rivedi l'interpretazione dell'IA
 
-Il costruttore di regole visualizza:
+La pagina visualizza:
 
 Interpretazione analizzata:: Come l'IA ha interpretato il tuo prompt in linguaggio semplice.
 Definizione della regola:: La regola strutturata che include il tipo di risorsa, la logica delle condizioni e i criteri di valutazione.
@@ -123,7 +128,7 @@ Dopo aver convalidato la regola, puoi salvarla come bozza o impostarla per l'ese
 
 
 .Risultato
-La tua regola personalizzata viene creata e visualizzata nel catalogo delle regole. Se imposti una pianificazione, la regola controlla le tue risorse FSx for ONTAP con la frequenza specificata. Se in seguito modifichi la regola, il sistema ti guida attraverso gli stessi passaggi — chat, revisione, approvazione e convalida — prima di salvare la versione aggiornata.
+La tua regola personalizzata viene creata ed elencata nel catalogo delle regole. Se imposti una pianificazione, la regola controlla le tue risorse FSx for ONTAP alla frequenza specificata. Se parti da una configurazione ben strutturata, la descrizione della regola indica che la regola si basa su tale configurazione. La configurazione originale non viene modificata né rimossa. Se modifichi la regola in un secondo momento, il sistema ti guida attraverso gli stessi passaggi - chat, revisione, approvazione e convalida - prima di salvare la versione aggiornata.
 
 
 

@@ -61,7 +61,7 @@ L'aggiunta di coppie HA si applica solo ai file system Single-AZ di seconda gene
 link:add-ha-pairs.html["Aggiungi coppie HA"].
 
 .Qual è la differenza tra le credenziali ONTAP primarie e quelle ONTAP con restrizioni?
-Per impostazione predefinita, un file system utilizza le credenziali primarie di ONTAP, ovvero le tue credenziali principali per gestire il file system. Le credenziali con restrizioni vengono utilizzate solo per operazioni di AI come Ask Me, Rule builder e Custom dashboards. Se non hai fornito credenziali con restrizioni, Workload Factory crea credenziali ONTAP di sola lettura per tali operazioni. Per gestire le credenziali è necessario un collegamento.
+Per impostazione predefinita, un file system utilizza le credenziali ONTAP primarie, ovvero le credenziali principali per gestire il file system. Le credenziali con restrizioni vengono utilizzate solo per operazioni AI come Ask Me, Custom rules e Custom dashboards. Se non hai fornito credenziali con restrizioni, Workload Factory crea credenziali ONTAP di sola lettura per tali operazioni. Per gestire le credenziali è necessario un collegamento.
 
 link:manage-file-system-settings.html["Gestisci le credenziali ONTAP"]
 

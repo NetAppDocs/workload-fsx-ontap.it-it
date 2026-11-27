@@ -14,18 +14,18 @@ summary: Visualizza, modifica, metti in pausa, riprendi, testa ed elimina le reg
 
 
 [role="lead"]
-Il catalogo delle regole in NetApp Workload Factory ti offre un unico punto di gestione per tutte le tue regole architetturali personalizzate. Puoi rivedere i dettagli e i risultati delle regole, modificare le regole, eseguire test rapidi, sospendere o riprendere le valutazioni pianificate ed eliminare le regole che non ti servono più.
+Il catalogo Rules in NetApp Workload Factory ti offre un unico posto per gestire tutte le tue regole architetturali personalizzate. Puoi esaminare i dettagli e i risultati delle regole, modificarle, attivare le notifiche per le esecuzioni pianificate, eseguire test rapidi, sospendere o riprendere le valutazioni pianificate ed eliminare le regole che non ti servono più.
 
 
 
 [[view-the-rules-catalog]]
 == Visualizza il catalogo delle regole
 
-Il catalogo delle regole mostra tutte le regole che hai creato, il loro stato, la pianificazione e i risultati più recenti.
+Il catalogo delle regole mostra tutte le regole che hai creato, il loro stato, la pianificazione, i risultati più recenti e se le notifiche sono attive.
 
 .Fasi
 . Accedere utilizzando uno dei link:https://docs.netapp.com/us-en/workload-setup-admin/console-experiences.html["esperienze di console"^].
-. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger viene utilizzata per navigare tra carichi di lavoro quali storage, eda, ai, database, vmware e amministrazione."] e poi seleziona *Well-architected* > *Costruttore di regole*.
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger viene utilizzata per navigare tra carichi di lavoro quali storage, eda, ai, database, vmware e amministrazione."] e poi seleziona *Well-architected* > *Regole personalizzate*.
 . Seleziona *Visualizza le tue regole* per aprire il catalogo delle regole.
 
 
@@ -43,6 +43,29 @@ I risultati mostrano quali risorse seguono la tua regola e quali no.
 
 
 Se il controllo non è andato a buon fine per alcuni elementi, leggi il messaggio di errore per scoprirne il motivo. Le cause più comuni sono problemi di connessione, autorizzazioni mancanti o un collegamento non configurato.
+
+
+
+[[receive-notifications-for-a-scheduled-custom-rule]]
+== Ricevi notifiche per una regola personalizzata pianificata
+
+Ricevi una notifica al termine di una regola personalizzata pianificata, così potrai esaminarne i risultati senza dover effettuare l'accesso.
+
+Le notifiche sono disattivate per impostazione predefinita e devono essere attivate per ogni regola. Dopo ogni esecuzione programmata, Workload Factory invia una notifica utilizzando i canali già configurati per l'account. Qualsiasi utente dell'account può attivare o disattivare le notifiche. I test manuali non inviano notifiche.
+
+.Prima di iniziare
+Verifica che la regola possa essere eseguita in base a una pianificazione e che il tuo account possa inviare notifiche.
+
+* Puoi modificare questa impostazione solo quando la regola è pianificata.
+* Il servizio di notifica di Workload Factory è abilitato. link:https://docs.netapp.com/us-en/workload-setup-admin/configure-notifications.html["Configurare le notifiche in Workload Factory"^].
+
+
+.Fasi
+. Nel catalogo delle regole, seleziona la regola.
+. Se *Avvisami* non è disponibile perché la regola non è pianificata, pianifica la regola e riaprila.
+. Se l'opzione *Avvisami* non è disponibile perché le notifiche non sono configurate, configura le notifiche per l'account e poi riapri la regola.
+. Attiva *Avvisami* e scegli se ricevere notifiche per tutte le esecuzioni programmate o solo per quelle che falliscono o hanno esito parziale.
+
 
 
 
@@ -81,14 +104,14 @@ Il sistema mostra cosa è cambiato rispetto alla regola corrente prima di salvar
 
 
 
-Mentre modifichi una regola, la regola appare come *In modifica* per te. Gli altri utenti continuano a vedere la regola pianificata corrente e le esecuzioni pianificate proseguono normalmente finché non salvi le modifiche.
+Mentre modifichi una regola, la regola appare come *In modifica* per te. Gli altri utenti vedono ancora la regola pianificata corrente e le esecuzioni pianificate continuano normalmente finché non salvi le modifiche. La modifica di una regola non attiva né disattiva le relative notifiche.
 
 
 
 [[pause-a-rule]]
 == Metti in pausa una regola
 
-Metti in pausa una regola per interrompere le valutazioni senza eliminarla. Le regole in pausa restano nel catalogo e puoi riattivarle in qualsiasi momento.
+Metti in pausa una regola per interrompere le valutazioni senza eliminarla. Le regole in pausa restano nel catalogo e puoi riattivarle in qualsiasi momento. Mettere in pausa una regola non attiva né disattiva le relative notifiche.
 
 .Fasi
 . Nel catalogo delle regole, seleziona la regola che vuoi mettere in pausa.
@@ -121,7 +144,7 @@ La regola viene rimossa dal catalogo. Tutta la cronologia delle valutazioni vien
 [[run-a-quick-test]]
 == Esegui un test rapido
 
-Esegui un test rapido in qualsiasi momento per verificare la conformità corrente senza aspettare la prossima esecuzione programmata.
+Esegui un test rapido in qualsiasi momento per verificare la conformità corrente senza dover attendere la successiva esecuzione programmata. Un test rapido non invia alcuna notifica.
 
 .Fasi
 . Nel catalogo delle regole, seleziona la regola che vuoi valutare.

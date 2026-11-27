@@ -21,7 +21,7 @@ Le regole personalizzate ti consentono di impostare, verificare e applicare i tu
 [[overview]]
 == Panoramica
 
-Il costruttore di regole ti consente di creare regole personalizzate utilizzando un linguaggio semplice. Queste regole vengono verificate in tutte le tue risorse. Le regole personalizzate ti aiutano a far rispettare gli standard, i limiti di rischio e i requisiti operativi della tua organizzazione che le regole predefinite potrebbero non coprire.
+Le regole personalizzate ti consentono di creare controlli in linguaggio naturale. Queste regole vengono verificate in tutte le tue risorse. Le regole personalizzate ti aiutano a far rispettare gli standard, i limiti di rischio e i requisiti operativi della tua organizzazione che le regole predefinite potrebbero non coprire. Puoi avviare una regola personalizzata da una configurazione well-architected supportata. La configurazione originale rimane invariata e la nuova regola inizia come bozza finché non la pianifichi. Puoi ricevere una notifica quando una regola pianificata termina. link:manage-custom-rules.html["Gestisci le regole personalizzate"]
 
 
 NOTE: Se l'amministratore del tuo account ha disattivato le funzionalità basate sull'intelligenza artificiale, non puoi creare nuove regole né modificare quelle esistenti. Le regole già programmate continuano a essere eseguite. link:https://docs.netapp.com/us-en/workload-setup-admin/manage-genai-features.html["Scopri come gestire le funzionalità di intelligenza artificiale"^].
@@ -60,6 +60,7 @@ Collegamento o agente:: Necessario solo per le regole che devono connettersi dir
 * Ogni regola controlla un solo tipo di risorsa, ma può essere applicata a un'ampia gamma di risorse. Ad esempio, una regola può valutare i volumi in più regioni, in tutte le regioni o in più account. Per valutare diversi tipi di risorse, crea regole separate.
 * Le regole vengono eseguite al massimo una volta all'ora per evitare scansioni eccessive.
 * Le regole possono solo leggere il tuo ambiente e non possono apportare modifiche.
+* Una regola personalizzata creata a partire da una configurazione ben strutturata non modifica né annulla tale configurazione.
 * Puoi aggiornare queste impostazioni in seguito dal catalogo delle regole.
 
 
