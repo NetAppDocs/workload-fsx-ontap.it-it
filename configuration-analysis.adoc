@@ -203,7 +203,7 @@ L'ottimizzazione dei costi ti aiuta a ottenere il massimo valore per la tua atti
 
 * *Tiering dei dati freddi*
 +
-Abilita il tiering dei dati inattivi per ridurre l'utilizzo del tier di storage SSD. Applica una policy di tiering a ogni volume destinato allo storage di dati generici. Per i volumi di database diversi dai volumi primari SAP HANA, abilita il tiering dei dati inattivi, ove appropriato. FSx for ONTAP esegue continuamente la scansione dei dati per individuare i dati inattivi e li sposta nel tier del capacity pool senza interruzioni.
+Abilita il tiering dei dati cold per ridurre l'utilizzo del tier di storage SSD. Applica una policy di tiering a ogni volume dedicato allo storage di dati generici. Per i volumi di database diversi dai volumi primari SAP HANA, abilita il tiering dei dati cold dove appropriato. Usa la policy di tiering "None" per i volumi di dati, log e condivisi SAP HANA in modo che i dati attivi del database rimangano su storage dalle performance elevate. FSx for ONTAP analizza continuamente i dati alla ricerca di dati cold e li sposta nel tier del pool di capacità senza interruzioni.
 
 * *Efficienze dello storage*
 +
